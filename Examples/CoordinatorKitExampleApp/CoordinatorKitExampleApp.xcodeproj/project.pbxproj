@@ -1,0 +1,404 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1F56741F2F75291C00F53395 /* CoordinatorKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1F56741E2F75291C00F53395 /* CoordinatorKit */; };
+		A10000142D00000100000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000D2D00000100000001 /* AppDelegate.swift */; };
+		A10000152D00000100000001 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000E2D00000100000001 /* SceneDelegate.swift */; };
+		A10000162D00000100000001 /* MainAppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000F2D00000100000001 /* MainAppCoordinator.swift */; };
+		A10000172D00000100000001 /* LoginCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000102D00000100000001 /* LoginCoordinator.swift */; };
+		A10000182D00000100000001 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000112D00000100000001 /* HomeViewController.swift */; };
+		A10000192D00000100000001 /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000122D00000100000001 /* LoginViewController.swift */; };
+		A10000242D00000100000001 /* HomeCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000252D00000100000001 /* HomeCoordinator.swift */; };
+		A10000262D00000100000001 /* AboutCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000272D00000100000001 /* AboutCoordinator.swift */; };
+		A10000282D00000100000001 /* DetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000292D00000100000001 /* DetailViewController.swift */; };
+		A100002A2D00000100000001 /* AboutViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100002B2D00000100000001 /* AboutViewController.swift */; };
+		A100002C2D00000100000001 /* AboutDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100002D2D00000100000001 /* AboutDetailViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A10000082D00000100000001 /* CoordinatorKitExampleApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CoordinatorKitExampleApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A100000D2D00000100000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A100000E2D00000100000001 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		A100000F2D00000100000001 /* MainAppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainAppCoordinator.swift; sourceTree = "<group>"; };
+		A10000102D00000100000001 /* LoginCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginCoordinator.swift; sourceTree = "<group>"; };
+		A10000112D00000100000001 /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
+		A10000122D00000100000001 /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
+		A100001B2D00000100000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = SOURCE_ROOT; };
+		A10000252D00000100000001 /* HomeCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeCoordinator.swift; sourceTree = "<group>"; };
+		A10000272D00000100000001 /* AboutCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutCoordinator.swift; sourceTree = "<group>"; };
+		A10000292D00000100000001 /* DetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailViewController.swift; sourceTree = "<group>"; };
+		A100002B2D00000100000001 /* AboutViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutViewController.swift; sourceTree = "<group>"; };
+		A100002D2D00000100000001 /* AboutDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutDetailViewController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A10000072D00000100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1F56741F2F75291C00F53395 /* CoordinatorKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A10000012D00000100000001 = {
+			isa = PBXGroup;
+			children = (
+				A10000302D00000100000001 /* Core */,
+				A10000312D00000100000001 /* Features */,
+				A100001B2D00000100000001 /* Info.plist */,
+				A10000022D00000100000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A10000022D00000100000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A10000082D00000100000001 /* CoordinatorKitExampleApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A10000302D00000100000001 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				A100000D2D00000100000001 /* AppDelegate.swift */,
+				A100000E2D00000100000001 /* SceneDelegate.swift */,
+				A100000F2D00000100000001 /* MainAppCoordinator.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		A10000312D00000100000001 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				A10000322D00000100000001 /* About */,
+				A10000332D00000100000001 /* Home */,
+				A10000342D00000100000001 /* Login */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		A10000322D00000100000001 /* About */ = {
+			isa = PBXGroup;
+			children = (
+				A10000352D00000100000001 /* Coordinator */,
+				A10000362D00000100000001 /* Pages */,
+			);
+			path = About;
+			sourceTree = "<group>";
+		};
+		A10000332D00000100000001 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				A10000372D00000100000001 /* Coordinator */,
+				A10000382D00000100000001 /* Pages */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		A10000342D00000100000001 /* Login */ = {
+			isa = PBXGroup;
+			children = (
+				A10000392D00000100000001 /* Coordinator */,
+				A100003A2D00000100000001 /* Pages */,
+			);
+			path = Login;
+			sourceTree = "<group>";
+		};
+		A10000352D00000100000001 /* Coordinator */ = {
+			isa = PBXGroup;
+			children = (
+				A10000272D00000100000001 /* AboutCoordinator.swift */,
+			);
+			path = Coordinator;
+			sourceTree = "<group>";
+		};
+		A10000362D00000100000001 /* Pages */ = {
+			isa = PBXGroup;
+			children = (
+				A100002B2D00000100000001 /* AboutViewController.swift */,
+				A100002D2D00000100000001 /* AboutDetailViewController.swift */,
+			);
+			path = Pages;
+			sourceTree = "<group>";
+		};
+		A10000372D00000100000001 /* Coordinator */ = {
+			isa = PBXGroup;
+			children = (
+				A10000252D00000100000001 /* HomeCoordinator.swift */,
+			);
+			path = Coordinator;
+			sourceTree = "<group>";
+		};
+		A10000382D00000100000001 /* Pages */ = {
+			isa = PBXGroup;
+			children = (
+				A10000112D00000100000001 /* HomeViewController.swift */,
+				A10000292D00000100000001 /* DetailViewController.swift */,
+			);
+			path = Pages;
+			sourceTree = "<group>";
+		};
+		A10000392D00000100000001 /* Coordinator */ = {
+			isa = PBXGroup;
+			children = (
+				A10000102D00000100000001 /* LoginCoordinator.swift */,
+			);
+			path = Coordinator;
+			sourceTree = "<group>";
+		};
+		A100003A2D00000100000001 /* Pages */ = {
+			isa = PBXGroup;
+			children = (
+				A10000122D00000100000001 /* LoginViewController.swift */,
+			);
+			path = Pages;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A100000C2D00000100000001 /* CoordinatorKitExampleApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000202D00000100000001 /* Build configuration list for PBXNativeTarget "CoordinatorKitExampleApp" */;
+			buildPhases = (
+				A10000062D00000100000001 /* Sources */,
+				A10000072D00000100000001 /* Frameworks */,
+				A10000212D00000100000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CoordinatorKitExampleApp;
+			packageProductDependencies = (
+				1F56741E2F75291C00F53395 /* CoordinatorKit */,
+			);
+			productName = CoordinatorKitExampleApp;
+			productReference = A10000082D00000100000001 /* CoordinatorKitExampleApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A10000032D00000100000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					A100000C2D00000100000001 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = A10000042D00000100000001 /* Build configuration list for PBXProject "CoordinatorKitExampleApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A10000012D00000100000001;
+			packageReferences = (
+				1F56741D2F75291C00F53395 /* XCLocalSwiftPackageReference "../../../CoordinatorKit" */,
+			);
+			productRefGroup = A10000022D00000100000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A100000C2D00000100000001 /* CoordinatorKitExampleApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A10000212D00000100000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A10000062D00000100000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000142D00000100000001 /* AppDelegate.swift in Sources */,
+				A10000152D00000100000001 /* SceneDelegate.swift in Sources */,
+				A10000162D00000100000001 /* MainAppCoordinator.swift in Sources */,
+				A10000172D00000100000001 /* LoginCoordinator.swift in Sources */,
+				A10000182D00000100000001 /* HomeViewController.swift in Sources */,
+				A10000192D00000100000001 /* LoginViewController.swift in Sources */,
+				A10000242D00000100000001 /* HomeCoordinator.swift in Sources */,
+				A10000262D00000100000001 /* AboutCoordinator.swift in Sources */,
+				A10000282D00000100000001 /* DetailViewController.swift in Sources */,
+				A100002A2D00000100000001 /* AboutViewController.swift in Sources */,
+				A100002C2D00000100000001 /* AboutDetailViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A100001D2D00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A100001E2D00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A10000222D00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.CoordinatorKitExampleApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A10000232D00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.CoordinatorKitExampleApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A10000042D00000100000001 /* Build configuration list for PBXProject "CoordinatorKitExampleApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A100001D2D00000100000001 /* Debug */,
+				A100001E2D00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000202D00000100000001 /* Build configuration list for PBXNativeTarget "CoordinatorKitExampleApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000222D00000100000001 /* Debug */,
+				A10000232D00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		1F56741D2F75291C00F53395 /* XCLocalSwiftPackageReference "../../../CoordinatorKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../../CoordinatorKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1F56741E2F75291C00F53395 /* CoordinatorKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1F56741D2F75291C00F53395 /* XCLocalSwiftPackageReference "../../../CoordinatorKit" */;
+			productName = CoordinatorKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A10000032D00000100000001 /* Project object */;
+}
