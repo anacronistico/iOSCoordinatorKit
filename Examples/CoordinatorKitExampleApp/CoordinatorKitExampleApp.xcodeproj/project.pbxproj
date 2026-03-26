@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		1F56741F2F75291C00F53395 /* CoordinatorKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1F56741E2F75291C00F53395 /* CoordinatorKit */; };
+		1F56742D2F754FC200F53395 /* CoordinatorKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1F56742C2F754FC200F53395 /* CoordinatorKit */; };
 		A10000142D00000100000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000D2D00000100000001 /* AppDelegate.swift */; };
 		A10000152D00000100000001 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000E2D00000100000001 /* SceneDelegate.swift */; };
 		A10000162D00000100000001 /* MainAppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000F2D00000100000001 /* MainAppCoordinator.swift */; };
@@ -42,7 +42,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1F56741F2F75291C00F53395 /* CoordinatorKit in Frameworks */,
+				1F56742D2F754FC200F53395 /* CoordinatorKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -181,7 +181,7 @@
 			);
 			name = CoordinatorKitExampleApp;
 			packageProductDependencies = (
-				1F56741E2F75291C00F53395 /* CoordinatorKit */,
+				1F56742C2F754FC200F53395 /* CoordinatorKit */,
 			);
 			productName = CoordinatorKitExampleApp;
 			productReference = A10000082D00000100000001 /* CoordinatorKitExampleApp.app */;
@@ -212,7 +212,7 @@
 			);
 			mainGroup = A10000012D00000100000001;
 			packageReferences = (
-				1F56741D2F75291C00F53395 /* XCLocalSwiftPackageReference "../../../CoordinatorKit" */,
+				1F56742B2F754FC200F53395 /* XCLocalSwiftPackageReference "../../../iOSCoordinatorKit" */,
 			);
 			productRefGroup = A10000022D00000100000001 /* Products */;
 			projectDirPath = "";
@@ -386,16 +386,15 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		1F56741D2F75291C00F53395 /* XCLocalSwiftPackageReference "../../../CoordinatorKit" */ = {
+		1F56742B2F754FC200F53395 /* XCLocalSwiftPackageReference "../../../iOSCoordinatorKit" */ = {
 			isa = XCLocalSwiftPackageReference;
-			relativePath = ../../../CoordinatorKit;
+			relativePath = ../../../iOSCoordinatorKit;
 		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		1F56741E2F75291C00F53395 /* CoordinatorKit */ = {
+		1F56742C2F754FC200F53395 /* CoordinatorKit */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 1F56741D2F75291C00F53395 /* XCLocalSwiftPackageReference "../../../CoordinatorKit" */;
 			productName = CoordinatorKit;
 		};
 /* End XCSwiftPackageProductDependency section */
